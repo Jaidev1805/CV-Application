@@ -1,0 +1,121 @@
+:root {
+    --section-bg: linear-gradient(145deg, #fffdf8 0%, #f4f7fb 100%);
+    --section-surface: rgba(255, 255, 255, 0.9);
+    --section-border: #d9e2ec;
+    --section-title: #1f2937;
+    --section-text: #475569;
+    --section-muted: #64748b;
+    --section-accent: #0f766e;
+    --section-accent-dark: #115e59;
+    --section-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.experience-card {
+    width: min(100%, 620px);
+    padding: 2rem;
+    margin: 1.5rem auto;
+    border: 1px solid var(--section-border);
+    border-radius: 8px;
+    background: var(--section-bg);
+    box-shadow: var(--section-shadow);
+}
+
+.experience-card__header {
+    margin-bottom: 1.5rem;
+}
+
+.experience-card__eyebrow {
+    margin: 0 0 0.4rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--section-accent);
+}
+
+.experience-card__header h2 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: var(--section-title);
+}
+
+.experience-form,
+.experience-display {
+    display: grid;
+    gap: 1rem;
+}
+
+.experience-field,
+.experience-display__row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.experience-field span,
+.experience-display__row span {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--section-muted);
+}
+
+.experience-field input {
+    padding: 0.9rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: var(--section-surface);
+    font-size: 1rem;
+    color: var(--section-title);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.experience-field input:focus {
+    border-color: var(--section-accent);
+    box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.12);
+    transform: translateY(-1px);
+}
+
+.experience-display__row {
+    padding: 1rem 1.1rem;
+    border: 1px solid rgba(203, 213, 225, 0.8);
+    border-radius: 8px;
+    background: var(--section-surface);
+}
+
+.experience-display__row p {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--section-text);
+}
+
+.experience-button {
+    margin-top: 1.5rem;
+    padding: 0.9rem 1.4rem;
+    border: none;
+    border-radius: 8px;
+    background: var(--section-accent);
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.experience-button:hover {
+    background: var(--section-accent-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px rgba(15, 118, 110, 0.18);
+}
+
+.experience-button--secondary {
+    background: #e2e8f0;
+    color: var(--section-title);
+    margin: 10px 20px;
+}
+
+.experience-button--secondary:hover {
+    background: #cbd5e1;
+    box-shadow: 0 12px 24px rgba(100, 116, 139, 0.16);
+}

@@ -1,0 +1,109 @@
+.CV-Preview-Container {
+    display: flex;
+    flex-direction: column;
+}
+
+.CV-Sheet__header-text h2 {
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
+    color: var(--section-title);
+    font-family: inherit;
+    text-align: center;
+}
+
+.CV-Sheet__body {
+    width: 595px;
+    height: 842px;
+    padding: 30px 40px;
+    margin: 0 auto;
+    background: #ffffff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.resume-header {
+    text-align: center;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+.resume-header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    letter-spacing: 1px;
+    font-family: "DM Sans", sans-serif;
+    color: #1a1a1a;
+}
+
+.resume-contact {
+    font-size: 0.85rem;
+    color: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-family: "DM Sans", sans-serif;
+}
+
+.resume-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resume-section p {
+    margin: 0;
+}
+
+.resume-section-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 2px;
+    margin: 0 0 4px 0;
+    letter-spacing: 1px;
+    color: #1a1a1a;
+}
+
+.resume-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.resume-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.resume-company,
+.resume-school {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.resume-duration {
+    font-size: 0.85rem;
+    color: #555;
+    font-style: italic;
+    font-family: "DM Sans", sans-serif;
+}
+
+.resume-position,
+.resume-degree {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #333;
+    margin: 0;
+}

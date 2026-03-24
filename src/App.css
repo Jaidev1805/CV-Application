@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Asimovian&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    font-family: "DM Sans", sans-serif;
+}
+
+.Flex-box {
+    display: flex;
+}
+
+.resume-page {
+    min-height: 100vh;
+    padding: 3rem 1.25rem 4rem;
+    background-color: #f8fafc;
+}
+
+.resume-page__intro {
+    width: min(100%, 780px);
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+.resume-page__eyebrow {
+    margin: 0 0 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #0f766e;
+}
+
+.resume-page__intro h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    color: #0f172a;
+}
+
+.resume-page__text {
+    margin: 0.9rem auto 0;
+    max-width: 42rem;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+.resume-page__sections {
+    width: min(100%, 760px);
+}
